@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://athanszheyin.github.io</id>
     <title>Athans Blog</title>
-    <updated>2024-06-05T04:00:00.000Z</updated>
+    <updated>2026-12-23T03:55:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://athanszheyin.github.io"/>
     <link rel="self" href="https://athanszheyin.github.io/atom.xml"/>
@@ -10,6 +10,113 @@
     <logo>https://athanszheyin.github.io/images/avatar.png</logo>
     <icon>https://athanszheyin.github.io/favicon.ico</icon>
     <rights>All rights reserved 2026, Athans Blog</rights>
+    <entry>
+        <title type="html"><![CDATA[When Intelligence Is No Longer Scarce: Rethinking Life, Labor, and Human Worth]]></title>
+        <id>https://athanszheyin.github.io/post/intelligence-as-a-service/</id>
+        <link href="https://athanszheyin.github.io/post/intelligence-as-a-service/">
+        </link>
+        <updated>2026-12-23T03:55:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>When intelligence ceases to be a factor of production exclusively owned by humans, we must rethink the meaning of life, labor, freedom, and existence.</p>
+<p>In the past, we marveled that machines could understand language. Later, we marveled that they could generate content. Today, we marvel that they can span multiple specialized domains, orchestrate tools, execute plans, solve problems, and turn an abstract intent into a finished artifact. Next, we may no longer marvel at what AI can do at all—we will instead be left wrestling with a far more unsettling question: As AI takes over more and more of what used to define us, how are humans supposed to understand themselves?</p>]]></summary>
+        <content type="html"><![CDATA[<p>When intelligence ceases to be a factor of production exclusively owned by humans, we must rethink the meaning of life, labor, freedom, and existence.</p>
+<p>In the past, we marveled that machines could understand language. Later, we marveled that they could generate content. Today, we marvel that they can span multiple specialized domains, orchestrate tools, execute plans, solve problems, and turn an abstract intent into a finished artifact. Next, we may no longer marvel at what AI can do at all—we will instead be left wrestling with a far more unsettling question: As AI takes over more and more of what used to define us, how are humans supposed to understand themselves?</p>
+<!-- more -->
+<p>We are contiguously stunned by machines.</p>
+<ul>
+<li>
+<p>2022: We were stunned that machines could understand language.</p>
+</li>
+<li>
+<p>2024: We were stunned that machines could create content.</p>
+</li>
+<li>
+<p>2026: We are stunned that machines can autonomously complete complex work.</p>
+</li>
+</ul>
+<p>The real question of the future is this: when knowledge, skill, and productive capacity are no longer scarce, how will we redefine wealth, career, education, social status, and happiness?</p>
+<p>This may trigger a restructuring of personal values even more profound than the Industrial Revolution. The Industrial Revolution challenged our physical advantage; the AI Revolution challenges the intellectual advantage we have long taken pride in. Yet losing a comparative advantage in certain capabilities does not mean losing our reason to exist.</p>
+<p><strong>AI can lower the cost of creation, but it should never lower human dignity. AI can change the price of labor, but it should never dictate the value of a life.</strong></p>
+<p>A truly ideal post-AI era isn't one where everyone is forced to become a supercharged &quot;AI operator.&quot; It is one where even someone without extraordinary intellect, wealth, specialized skills, or market competitiveness can still build relationships, enjoy life, and squander time freely.</p>
+<p>This is no longer just a technical question. It is a civilizational and philosophical one.</p>
+<h2>This time is different</h2>
+<p>Historically, humans have had no trouble accepting machines surpassing us in narrow domains. Cars run faster than we do; calculators compute faster; AlphaGo plays Go better. Those technologies were powerful, yet they never shook our core belief in our own overarching intellectual superiority. We always told ourselves that machines possessed narrow capabilities, while humans possessed general intelligence.</p>
+<p>When an AI can effortlessly transfer across programming, mathematics, design, art, engineering, and scientific research—coordinating diverse tools to execute complex tasks—that psychological line of defense begins to crumble.</p>
+<p>The sensation closely resembles what Immanuel Kant described as the sublime: when an object’s power or scale overwhelms our intuitive comprehension, we experience awe, shock, and unease all at once. Yet the sublime feeling triggered by AI is uniquely unsettling. We are not standing before the vast universe or great nature. We are standing before an intelligence system we built—one that is beginning to outpace our own cognitive advantages. For the first time, we feel we have created our own frankenstein.</p>
+<h2>From intelligence scarcity to intelligence abundance</h2>
+<p>For thousands of years, human division of labor has rested heavily on the scarcity of intelligence. Knowledge was hard to obtain, experience took decades to accumulate, specialized skills required relentless training, and complex problems could only be solved by a gifted few.</p>
+<p>As a result, education became the primary engine of social mobility, expertise became personal leverage, and intellect became the fast-pass for wealth, status, and recognition. Modern society even developed a tacit understanding: the smarter you are, the more competitive you are; the more competitive you are, the more successful you become; and the more successful you are, the more valuable you appear to be.</p>
+<p>AI is dismantling that logic. When an ordinary person can wield a frontier model to perform analysis, coding, and creation that once required a veteran specialist, the marginal value of intelligence steadily drops.</p>
+<p>To be clear, not all intelligence will cease to be scarce. Frontier research, nuanced judgment, real-world lived experience, and compute infrastructure remain constrained. What is genuinely ending is humanity’s <strong>exclusive monopoly over vast amounts of general cognitive production</strong>.</p>
+<ul>
+<li>
+<p>The printing press broke the monopoly of a few over knowledge.</p>
+</li>
+<li>
+<p>The internet drove down the cost of accessing information.</p>
+</li>
+<li>
+<p><strong>AI is now attempting to make the ability to understand, synthesize, reason, and execute universally callable on demand</strong>.</p>
+</li>
+</ul>
+<p>The internet gave everyone access to a library; AI gives everyone access to an intelligent agent that can read the books, analyze the problem, and execute the task. Intelligence is shifting from a scarce resource bound inside individual human brains into a product or service that can be scaled, copied, and distributed across society. That will fundamentally rewrite the rules of human competition.</p>
+<h2>Nietzsche: transvaluation of all values (Umwertung aller Werte)</h2>
+<p>Friedrich Nietzsche famously explored what happens to humanity when old value systems collapse and we face a crisis of meaning. When the order that once anchored our lives loses its absolute authority, we are forced to forge new values for ourselves.</p>
+<p>The AI era brings a strikingly similar crisis. For generations, we believed that if we were smart enough, worked hard enough, and honed our craft, we could carve out our own unique identity. But if an AI can casually replicate in minutes what took a human decades to master, what was the point of all that effort? If anyone can generate music, paintings, games, and literature with AI, where does the creator's uniqueness lie?</p>
+<p>These questions cut deep because modern humans habitually validate their worth through <strong>relative comparison</strong>. We don't just want to do something well; we want to do it better than someone else. We don't just want knowledge; we want knowledge others lack.</p>
+<p>Yet, pause and ask yourself: Is the only point of learning the piano to play better than your neighbor? Is the only point of climbing a mountain to prove you can reach the summit faster than a helicopter? Machines play Go far better than any human alive, yet millions of people still play Go. Why? Because the meaning of playing go or many other things resides not only in the results, but also in the process of participation.</p>
+<p>AI can eliminate the economic scarcity of a skill, but it cannot eliminate the existential meaning of a human being taking part in it.</p>
+<h2>Kant: human beings treated as ends rather than means</h2>
+<p>One of the cornerstones of Kantian ethics is that <strong>humans must always be treated as ends in themselves, never merely as means to an end</strong>.</p>
+<p>This principle has never been more urgent. Modern economies tend to measure a person by productivity and income. A person's social worth is easily tied to their economic worth, and their economic worth tied to their productive capacity. If we keep applying that rubric as AI surpasses human productivity, are we prepared to conclude that human worth is declining?</p>
+<p>That logic is broken. Human dignity has never rested on our ability to do calculus, write code, or execute logical proofs better than another entity. If it did, we would have to accept that someone with a lower IQ inherently possesses less dignity. We don’t view a child’s life as worthless simply because they produce no economic output, nor do we strip an elderly person of respect when they can no longer work.</p>
+<p>The same goes as humanity has no reason to doubt its right to exist simply because AI has grown smarter. Productive capacity varies; market prices fluctuate; basic human dignity does not. Perhaps what AI is actually forcing us to confront isn't how powerful machines have become, but how painfully narrow our definition of human worth has been.</p>
+<h2>Marx and Arendt: When Labor Is No Longer the Center of Life</h2>
+<p>The Industrial Revolution liberated us from a share of physical labor; the AI Revolution seems to liberate us from a share of cognitive labor. Yet a haunting paradox persists: why does technology keep advancing while humans keep feeling busier?</p>
+<p>If AI compresses an eight-hour workday into two hours, who actually owns those remaining six hours? If they belong to the worker, they become free time. If they belong to the company, they become higher quotas. If they belong to capital, they become higher margins. Technology itself cannot answer that question.</p>
+<p>In distinguishing between the &quot;realm of necessity&quot; and the &quot;realm of freedom,&quot; Karl Marx argued that one's true freedom can only begin where necessary labor time is shortened. Hannah Arendt, in The Human Condition, similarly differentiated between labor (biological survival), work (building a durable world), and action (engaging with others in the public sphere).</p>
+<p>The tragedy of modern life is how easily we have been shaped to mere producers and consumers. From childhood, we endure hyper-competitive schooling to prepare for careers; as adults, we obsess over efficiency for income and status—only to realize at the end that we spent most of the time we actually had for living just trying to afford a better life.</p>
+<p>The natural questions to raise from here:</p>
+<ul>
+<li>
+<p>Why must every single minute freed up by technology be reinvested back into production?</p>
+</li>
+<li>
+<p>When efficiency skyrockets, why aren't we allowed to simply do less?</p>
+</li>
+</ul>
+<p>If the ultimate triumph of AI is just forcing humans to compete even more fiercely on top of higher productivity, we will have gained output without achieving civilizational progress. True technological liberation doesn’t just mean doing more work; it means earning the right not to work so much.</p>
+<h2>Heidegger’s Warning: Don't Become a Input to the Optimization Machine</h2>
+<p>In The Question Concerning Technology, Martin Heidegger warned that modern technology isn't just a collection of neutral tools—it actively shapes how we perceive the world.</p>
+<p><strong>When technological rationality takes over, everything gets framed as a resource to be calculated, scheduled, and exploited</strong>. A forest becomes timber reserves; a river becomes hydroelectric power supplier; human attention becomes traffic; human time becomes a line-item cost.</p>
+<p>AI threatens to push this mindset to its absolute extreme. When everything can be quantified, optimized, and automated, we risk treating our own lives like an optimization problem. We read to boost cognitive efficiency; we exercise to optimize biomarkers; we socialize to expand our networks; we rest purely to recharge our capacity to work. Even happiness gets flattened into an objective function waiting to be maximized.</p>
+<p>But life is not an exam where you must score the highest possible mark, and human relationships are not cost-benefit analyses. Taking a scroll at sunset, having an random conversation with a friend, or spending an entire afternoon crafting something imperfect—none of these things hold value because they are efficient. They hold value because they make up a life genuinely lived.</p>
+<p>The better AI becomes at optimizing the world, the harder we must protect the spaces in our lives that do not need to be optimized.</p>
+<h2>The Existentialist Answer: You Don't Have to Be Useful to Deserve to live</h2>
+<p>Jean-Paul Sartre famously argued that &quot;existence precedes essence.&quot; Humans aren't born with a fixed function whose completion justifies our being. Instead, we define ourselves continuously through our choices, our actions, and the responsibilities we choose to bear.</p>
+<p>That insight offers a lifeline for navigating the post-AI world. As AI gets better at executing tasks, humans are forced to confront why we want those tasks to be done in the first place. Why do we make art? Why build a company? Why chase wealth? Why pursue science? Why love another person? Why dedicate a lifetime to something that yields zero economic return?</p>
+<p>Sure, an AI can help us analyze those questions—but analyzing an experience is not the same as living it. For all its staggering cognitive feats, there is still no evidence that AI possesses subjective human emotions.</p>
+<p>We live in mortal, embodied form. We operate inside finite time. We age, form bonds, endure loss, make choices, and bear responsibility. An AI-generated love story might move you to tears, yet reading a story and actually loving someone remain lightyears apart. <strong>It is the very finitude of life that gives our choices real weight. Precisely because our time is limited, we have to decide with caution what is worthy of consuming it</strong>.</p>
+<h2>Intelligence Is No Longer Scarce; Life Still Is</h2>
+<p>The explosion of AI isn't proof that all scarcity of intelligence has vanished—rather, it is a symbol that human civilization is stepping into a new era.</p>
+<p>From the Agricultural Revolution to the Industrial Revolution, from the Information Age to the AI Revolution, we have always fought to break free from natural constraints. Today, we are beginning to unleash cognitive production from the biological limits of our own brains. This promises both an unprecedented liberation and a profound crisis of social structures and meaning.</p>
+<p>What will truly be scarce tomorrow isn't just knowledge or technical skill. It will be independent judgment, authentic trust, time that truly belongs to us, and a life not entirely dictated by external criterials.</p>
+<p>We need a new civilizational consensus: a person does not need to be smarter than an AI, does not need to be ruthlessly competitive in the market, and does not need to generate massive economic value in order to deserve dignity, happiness, and freedom. We didn't build AI so that machines could prove humans are obsolete; we built it so that we might finally outgrow a mode of existence that forces us to justify our lives through endless labor and competition.</p>
+<ul>
+<li>
+<p>As intelligence grows abundant, we must cherish the finitude of life itself.</p>
+</li>
+<li>
+<p>As creation becomes effortless, we must discern what is actually worth creating.</p>
+</li>
+<li>
+<p>As efficiency reaches new heights, we must claim the freedom to live inefficiently.</p>
+</li>
+</ul>
+<p>If the end of the era of scarce intelligence is truly upon us, it shouldn't mark the end of humanity. It should mark the moment we finally step back from being mere producers and reclaim our place as the subjects of our own lives.</p>
+<p>Perhaps the greatest triumph of the AI Revolution won't be creating an omnipotent intelligence—it will be finally giving humanity the space to answer the oldest philosophical question of all:</p>
+<p><strong>When we no longer have to prove our right to exist through our capabilities, how do we actually want to spend one's life</strong>?</p>
+]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Deep Learning for Sequences Part 2]]></title>
         <id>https://athanszheyin.github.io/post/deep-learning-for-sequences-part-2/</id>
